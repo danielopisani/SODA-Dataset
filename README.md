@@ -4,22 +4,23 @@ The SODA Dataset is a computer vision dataset containing aerial imagery of small
 ![Test](/assets/images/soda_image_001.png)
 
 ## Download SODA Dataset
-The SODA dataset can be downloaded from [here](https://drive.google.com/drive/folders/1Xd-7oHogMidzH5NA3_Ng1sU75_w66mBg?usp=sharing).
-
-#### [SODA_Dataset_Split_Altitudes_COCO.zip](https://drive.google.com/file/d/1FDHPxeEkI9II6IQKppnsVVXPg_wa0pHP/view?usp=drive_link)
+The SODA dataset is hosted on **Roboflow** for public access. The SODA Data repository on Roboflow can be accessed from [here](https://universe.roboflow.com/danielpisani/).
 * Description: The 829 images are grouped into their respective altitude directory.
 * Recommended usage: Test and validation using images captured from different altitudes.
 * Preprocessing: No image pre-processing steps were applied to the images.
-* Augmentation: No image augmentation steps were applied to the images. 
+* Augmentation: No image augmentation steps were applied to the images.
 
-#### [SODA_Dataset_COCO.zip](https://drive.google.com/file/d/1NBoaCBWChLasjTb1LVHwj-w_A_9jfG5F/view?usp=drive_link)
-* Description: The 829 images are merged into one directory.
-* Recommended usage: Training a small object detector using images captured at different altitudes.
-* Preprocessing: No image pre-processing steps were applied to the images.
-* Augmentation: No image augmentation steps were applied to the images. 
+Download Dataset Links:
+| Altitude  | Link |
+|----------|------|
+| 01m | [SODA_01m_Dataset](https://app.roboflow.com/danielpisani/01m/8) |
+| 05m | [SODA_05m_Dataset](https://app.roboflow.com/danielpisani/05m/22) |
+| 10m | [SODA_10m_Dataset](https://app.roboflow.com/danielpisani/10m/15) |
+| 15m | [SODA_15m_Dataset](https://app.roboflow.com/danielpisani/15m-wmp9b/29) |
+| 20m | [SODA_20m_Dataset](https://app.roboflow.com/danielpisani/20m/15) |
+| 25m | [SODA_25m_Dataset](https://app.roboflow.com/danielpisani/25m/10) |
+| 30m | [SODA_30m_Dataset](https://app.roboflow.com/danielpisani/30m-l8lai/14) |
 
-## Access the SODA Dataset from Roboflow
-The SODA dataset is also hosted on Roboflow for public access. The SODA Data repository on Roboflow can be accessed from [here](https://universe.roboflow.com/danielpisani/).
 
 ## Dataset Classes
 * Clear Plastic Bottles (clear_plastic_bottle)
